@@ -5,13 +5,13 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat '"C:/Users/deexx/AppData/Local/Python/pythoncore-3.15-64/python.exe" -m pip install pytest'
+                bat '"C:/Users/deexx/anaconda3/anaconda 7/python.exe" -m pip install pytest'
             }
         }
 
         stage('Unit Testing') {
             steps {
-                bat '"C:/Users/deexx/AppData/Local/Python/pythoncore-3.15-64/python.exe" -m pytest -v'
+                bat '"C:/Users/deexx/anaconda3/anaconda 7/python.exe" -m pytest -v'
             }
         }
     }
